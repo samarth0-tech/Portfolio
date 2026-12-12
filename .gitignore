@@ -1,3 +1,6 @@
+# Local Netlify state
+.netlify/
+
 # Dependencies
 node_modules/
 
