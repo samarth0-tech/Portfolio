@@ -2,6 +2,9 @@
 
 Interactive, light-theme 3D developer portfolio built with **React**, **Vite**, **TypeScript**, **Tailwind CSS**, **Three.js / React Three Fiber**, **Motion**, and **Lucide React**.
 
+- **Live Portfolio:** https://samarth-patil-portfolio-xcfe.netlify.app/
+- **GitHub Repository:** https://github.com/samarth0-tech/Portfolio
+
 ## Features
 
 - **Floating Glassmorphism Navigation**: Smooth scrolling, active section tracking via `IntersectionObserver`, and an accessible mobile navigation menu.
@@ -42,21 +45,35 @@ Interactive, light-theme 3D developer portfolio built with **React**, **Vite**, 
 
 ## Local Development
 
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Start the local development server:
+
+```bash
 npm run dev
 ```
 
 ## Testing & Production Build
 
+Run unit and component tests:
+
 ```bash
-# Run unit/component tests
 npm test
+```
 
-# Type-check and build production bundle
+Type-check and build the production bundle:
+
+```bash
 npm run build
+```
 
-# Preview production build locally
+Preview the production build locally:
+
+```bash
 npm run preview
 ```
 
