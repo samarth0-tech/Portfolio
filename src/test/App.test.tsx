@@ -108,6 +108,12 @@ describe('Portfolio App', () => {
     expect(repoLinks[0]).toHaveAttribute('href', 'https://github.com/samarth0-tech/codementor_ai');
     expect(repoLinks[0]).toHaveAttribute('target', '_blank');
     expect(repoLinks[0]).toHaveAttribute('rel', 'noopener noreferrer');
+
+    const liveDemoLinks = within(projectsSection).getAllByRole('link', { name: /Live Demo/i });
+    expect(liveDemoLinks).toHaveLength(1);
+    expect(liveDemoLinks[0]).toHaveAttribute('href', 'https://codementor-web-urws.onrender.com/');
+    expect(liveDemoLinks[0]).toHaveAttribute('target', '_blank');
+    expect(liveDemoLinks[0]).toHaveAttribute('rel', 'noopener noreferrer');
   });
 
   it('uses Samarth Patil Gmail compose URL and Copy Email action', async () => {

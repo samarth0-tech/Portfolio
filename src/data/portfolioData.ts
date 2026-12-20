@@ -132,6 +132,7 @@ export const PROJECTS: ProjectItem[] = [
       },
     ],
     githubUrl: 'https://github.com/samarth0-tech/codementor_ai',
+    liveDemoUrl: 'https://codementor-web-urws.onrender.com/',
     accentFrom: '#2563EB',
     accentTo: '#7C3AED',
   },

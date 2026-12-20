@@ -100,12 +100,12 @@ export function ProjectCard({ project }: ProjectCardProps) {
       </div>
 
       {/* Links */}
-      <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
+      <div className="mt-6 flex flex-col gap-3 border-t border-slate-100 pt-4 sm:flex-row sm:flex-wrap sm:items-center">
         <a
           href={project.githubUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-[40px] items-center gap-2 rounded-xl bg-slate-900 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-blue-700"
+          className="inline-flex min-h-[40px] w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-blue-700 sm:w-auto"
         >
           <Github className="h-4 w-4" aria-hidden="true" />
           View Repository
@@ -116,9 +116,10 @@ export function ProjectCard({ project }: ProjectCardProps) {
             href={project.liveDemoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 transition-colors hover:border-blue-300 hover:text-blue-700"
+            data-cursor-magnetic="true"
+            className="inline-flex min-h-[40px] w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 px-4 py-2 text-xs font-semibold text-white shadow-sm shadow-blue-600/15 transition-all hover:opacity-95 hover:shadow-md hover:shadow-blue-600/20 sm:w-auto"
           >
-            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+            <ExternalLink className="h-4 w-4" aria-hidden="true" />
             Live Demo
           </a>
         )}
